@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden; /* NO SCROLL */
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.text-box {
+  width: 20%; /* 1/5 of the page */
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.controls {
+  position: fixed;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+}
+
+button {
+  padding: 8px 14px;
+  margin: 0 10px;
+  font-size: 14px;
+}
